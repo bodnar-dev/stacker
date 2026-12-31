@@ -287,3 +287,5 @@ replace (
 	github.com/opencontainers/umoci => github.com/project-stacker/umoci v0.0.0-20240417195808-16c510104378
 	stackerbuild.io/stacker-bom => github.com/project-stacker/stacker-bom v0.0.0-20240509203427-4d685e046780
 )
+
+replace golang.org/x/crypto v0.18.0 => patch.socket.dev/gopatch/0332753e-2475-44f7-9ddd-db649068f313 v0.18.0-socketpatch.1
